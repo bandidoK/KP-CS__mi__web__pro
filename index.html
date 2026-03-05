@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KAP@CS | PROYECTO FINAL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Limelight&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/kpacs.js" defer></script>
+</head>
+
+<body class="standard-font">
+
+    <header>
+        <div class="logo-area">
+            KP@CS
+        </div>
+        <nav>
+            <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <ul class="nav-links" id="nav-links">
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="talento.html">Talento</a></li>
+                <li><a href="lugares.html">Lugares</a></li>
+                <li><a href="recursos.html">Recursos</a></li>
+                <li><a href="chat.html">Chat</a></li>
+                <li><a href="#" id="nav-contact">Acceso</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- MODAL DE ACCESO -->
+    <div id="auth-overlay" class="hidden">
+        <section id="registro__login">
+            <span id="close-auth">&times;</span>
+            <h2 id="auth-title">Acceso KPC</h2>
+
+            <!-- Contenedor de Inputs -->
+            <div id="auth-inputs" class="hidden">
+                <input type="text" placeholder="Usuario o Email" class="input-kpc">
+                <div class="password-wrapper">
+                    <input type="password" id="password-field" placeholder="Contraseña" class="input-kpc">
+                    <img src="img/eye__off.svg" id="toggle-password" alt="Ver contraseña">
+                </div>
+                <button class="btn-kpc hidden" id="btn-submit">Enviar Datos</button>
+            </div>
+
+            <!-- Botones de Selección -->
+            <div id="main-auth-btns">
+                <button class="btn-kpc" id="btn-login-view">Inicio Sesión</button>
+                <button class="btn-kpc" id="btn-register-view">Registro</button>
+            </div>
+        </section>
+    </div>
+
+    <main id="main-content">
+        <section class="home-banner"></section>
+
+        <section id="talent">
+            <h2>Talento Capaces</h2>
+            <p>Espacio dedicado a visibilizar las capacidades y el potencial de cada individuo del equipo.</p>
+            <a href="talento.html"><button class="btn-kpc" style="margin-top:1rem">Ver Talento</button></a>
+        </section>
+
+        <section id="places">
+            <h2>Lugares Accesibles</h2>
+            <p>Mapa y listado de entornos diseñados bajo criterios de inclusión total.</p>
+            <a href="lugares.html"><button class="btn-kpc" style="margin-top:1rem">Ver Mapa</button></a>
+        </section>
+
+        <section id="resources">
+            <h2>Recursos Técnicos</h2>
+            <p>Descarga de guías, protocolos de accesibilidad y assets del proyecto KPC.</p>
+            <a href="recursos.html"><button class="btn-kpc" style="margin-top:1rem">Ver Repositorio</button></a>
+        </section>
+    </main>
+
+</body>
+</html>
